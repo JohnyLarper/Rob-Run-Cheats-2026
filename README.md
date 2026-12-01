@@ -133,7 +133,6 @@ The Latest Ver of Rob Run Cheat **(UNDETECTED BYPASS)**. Windows runtime cheat f
 
 </details>
 
-*Functionality has not been independently verified.*
 
 ---
 
